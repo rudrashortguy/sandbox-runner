@@ -1,0 +1,8 @@
+[
+  "tests/test_main.py::test_health",
+  "tests/test_main.py::test_run_python_error",
+  "tests/test_main.py::test_run_python_hello",
+  "tests/test_main.py::test_run_restricted_builtins",
+  "tests/test_main.py::test_run_timeout",
+  "tests/test_main.py::test_run_unsupported_language"
+]

@@ -1,0 +1,33 @@
+{
+  "name": "sandbox-runner",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "latest",
+    "react-dom": "latest",
+    "axios": "latest",
+    "r": "latest",
+    "e": "latest",
+    "a": "latest",
+    "c": "latest",
+    "t": "latest",
+    "-": "latest",
+    "s": "latest",
+    "y": "latest",
+    "n": "latest",
+    "x": "latest",
+    "h": "latest",
+    "i": "latest",
+    "g": "latest",
+    "l": "latest",
+    "o": "latest"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build"
+  },
+  "browserslist": [
+    "> 0.5%",
+    "last 2 versions"
+  ]
+}
